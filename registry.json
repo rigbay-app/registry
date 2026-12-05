@@ -509,6 +509,49 @@
             "services": [],
             "outsideFiles": []
           }
+        },
+        {
+          "version": "0.1.1",
+          "hostApi": ">=0.1.4 <0.2",
+          "zip": "https://github.com/rigbay-app/module-scenes/releases/download/v0.1.1/scenes-0.1.1.zip",
+          "sha256": "b6505de7ac08450d6bf63261af42f62fd5e8911d7cfa2359d8136416fc0d1a42",
+          "size": 77495,
+          "released": "2026-12-05",
+          "declares": {
+            "admin": false,
+            "network": [],
+            "registry": [],
+            "services": [],
+            "outsideFiles": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "sunshine",
+      "name": "Game streaming",
+      "description": "Turns the Sunshine game-streaming host on and off, pairs Moonlight devices, edits its common settings and apps, and publishes streaming state.",
+      "repo": "https://github.com/rigbay-app/module-sunshine",
+      "icon": "https://raw.githubusercontent.com/rigbay-app/module-sunshine/v0.1.0/icon.svg",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "hostApi": ">=0.1.4 <0.2",
+          "zip": "https://github.com/rigbay-app/module-sunshine/releases/download/v0.1.0/sunshine-0.1.0.zip",
+          "sha256": "96ee62d412bafdb33f53c8a24f4f4ed7af7bd4011483fdc0841f6360e055e384",
+          "size": 122063,
+          "released": "2026-12-05",
+          "declares": {
+            "admin": true,
+            "network": [
+              "https://localhost:<web port> only: Sunshine's own web interface, and only when it shows Sunshine's own certificate; nothing else is contacted"
+            ],
+            "registry": [],
+            "services": [
+              "SunshineService: started and stopped, start type changed (only when you ask)"
+            ],
+            "outsideFiles": []
+          }
         }
       ]
     }
