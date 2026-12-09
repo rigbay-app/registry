@@ -552,6 +552,25 @@
             ],
             "outsideFiles": []
           }
+        },
+        {
+          "version": "0.1.1",
+          "hostApi": ">=0.1.4 <0.2",
+          "zip": "https://github.com/rigbay-app/module-sunshine/releases/download/v0.1.1/sunshine-0.1.1.zip",
+          "sha256": "cd1340de9b86f3a77eb08f1ecfc467de820307444ab459cc4aaf74ebed8914db",
+          "size": 122377,
+          "released": "2026-12-09",
+          "declares": {
+            "admin": true,
+            "network": [
+              "https://localhost:<web port> only: Sunshine's own web interface, and only when it shows Sunshine's own certificate; nothing else is contacted"
+            ],
+            "registry": [],
+            "services": [
+              "SunshineService: started and stopped, start type changed (only when you ask)"
+            ],
+            "outsideFiles": []
+          }
         }
       ]
     }
