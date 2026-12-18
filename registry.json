@@ -571,6 +571,27 @@
             ],
             "outsideFiles": []
           }
+        },
+        {
+          "version": "0.1.2",
+          "hostApi": ">=0.1.4 <0.2",
+          "zip": "https://github.com/rigbay-app/module-sunshine/releases/download/v0.1.2/sunshine-0.1.2.zip",
+          "sha256": "f457a99fde86ce113fd4ff420e13532ac9161c8dcd20a490024c6e093d22d8a5",
+          "size": 161978,
+          "released": "2026-12-18",
+          "declares": {
+            "admin": true,
+            "network": [
+              "https://localhost:<web port> only: Sunshine's own web interface, and only when it shows Sunshine's own certificate; nothing else is contacted"
+            ],
+            "registry": [],
+            "services": [
+              "SunshineService: started and stopped, start type changed (only when you ask)",
+              "Software display device you choose (class Display, ROOT\\ only, never a graphics card): turned on and off with SunshineService, only after you approve the rule",
+              "Windows display layout: the chosen virtual display taken off the desktop while nobody streams (saved by Windows, no refresh-rate change), only after you approve the rule"
+            ],
+            "outsideFiles": []
+          }
         }
       ]
     }
